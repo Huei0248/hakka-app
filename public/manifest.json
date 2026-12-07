@@ -1,0 +1,11 @@
+{
+  "name": "HakkaGo｜客語微通勤",
+  "short_name": "HakkaGo",
+  "description": "每天三分鐘，讓客語自然走進生活。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F5EF",
+  "theme_color": "#19334A",
+  "lang": "zh-TW",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
